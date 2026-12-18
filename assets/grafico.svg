@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 274" font-family="sans-serif">
+<rect width="760" height="274" fill="#0b1020"/>
+<text x="28" y="40" fill="#eef2ff" font-size="22" font-weight="700">ARA 1879 — Charging hours</text>
+<text x="28" y="84" fill="#aab6d3" font-size="15">Portable 2.3 kW</text>
+<rect x="240" y="64" width="430.0" height="26" rx="13" fill="#22d3ee"/>
+<text x="680.0" y="84" fill="#eef2ff" font-size="15">13.4</text>
+<text x="28" y="130" fill="#aab6d3" font-size="15">Wallbox 3.7 kW</text>
+<rect x="240" y="110" width="269.6" height="26" rx="13" fill="#22d3ee"/>
+<text x="519.6" y="130" fill="#eef2ff" font-size="15">8.4</text>
+<text x="28" y="176" fill="#aab6d3" font-size="15">Wallbox 7.4 kW</text>
+<rect x="240" y="156" width="134.8" height="26" rx="13" fill="#22d3ee"/>
+<text x="384.8" y="176" fill="#eef2ff" font-size="15">4.2</text>
+<text x="28" y="222" fill="#aab6d3" font-size="15">Wallbox 11 kW</text>
+<rect x="240" y="202" width="89.9" height="26" rx="13" fill="#22d3ee"/>
+<text x="339.9" y="222" fill="#eef2ff" font-size="15">2.8</text>
+</svg>
