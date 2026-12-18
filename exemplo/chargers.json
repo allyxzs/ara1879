@@ -1,0 +1,27 @@
+{
+  "battery_kwh": 58,
+  "soc_start": 32,
+  "soc_target": 80,
+  "efficiency": 0.9,
+  "offpeak_price": 0.18,
+  "peak_price": 0.42,
+  "departure_hour": 7,
+  "chargers": [
+    {
+      "name": "Portable 2.3 kW",
+      "kw": 2.3
+    },
+    {
+      "name": "Wallbox 3.7 kW",
+      "kw": 3.7
+    },
+    {
+      "name": "Wallbox 7.4 kW",
+      "kw": 7.4
+    },
+    {
+      "name": "Wallbox 11 kW",
+      "kw": 11
+    }
+  ]
+}
